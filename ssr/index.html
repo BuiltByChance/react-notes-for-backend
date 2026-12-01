@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>队列快照 · SSR 实验</title>
+  </head>
+  <body>
+    <main class="standalone">
+      <a href="/#ssr">← 返回服务端渲染笔记实验</a>
+      <h1>队列快照</h1>
+      <p>先点“处理一项”观察数量，再接入 React，重复同一操作。</p>
+      <div id="ssr-root" data-queue="__QUEUE__"><!--ssr-body--></div>
+      <button id="connect" type="button">接入 React</button>
+      <span id="connection" role="status">已收到服务端 HTML</span>
+    </main>
+    <script type="module" src="/src/ssr/client.tsx"></script>
+  </body>
+</html>
